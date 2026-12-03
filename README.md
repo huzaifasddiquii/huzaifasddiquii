@@ -16,9 +16,21 @@
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About me
 - 💼 **AIML Engineer** at **Silicon Interfaces**, working on **B2Cie™**, an AI education agent platform
 - 🎓 B.E Computer Science AIML Graduate, University of Mumbai (2025)
-- 🔭 Currently building: **Knee Osteoarthritis grading with Deep Learning** (CNN + Grad-CAM) and a **free AI video automation pipeline**
 - ☁️ **Microsoft Certified: Azure Solutions Architect (AZ-305)** · NVIDIA & Google AI certified · Generative AI with LLMs (DeepLearning.AI & AWS)
 - 📍 Thane, Maharashtra, India
+
+<h3 align="center">🔭 Currently building</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=A9FEF7&center=true&vCenter=true&width=650&lines=%E2%9A%99%EF%B8%8F+End-to-end+AI+automation+pipelines;%F0%9F%93%9A+RAG+systems+with+vector+databases;%F0%9F%A4%96+LLM+agents+that+use+tools+%26+APIs;%F0%9F%8E%99%EF%B8%8F+Real-time+voice+AI+agents;%F0%9F%A7%A0+Deep+learning+for+medical+imaging;%E2%98%81%EF%B8%8F+Scalable+GenAI+apps+on+Azure" alt="Currently building"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Automation-%E2%9A%99%EF%B8%8F-1f6feb?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RAG-Vector%20DB-ff4f8b?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LLM-Agents-8a2be2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Voice-AI-00b894?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Computer-Vision-f39c12?style=for-the-badge"/>
+</p>
 
 ---
 
