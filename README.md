@@ -1,5 +1,9 @@
-<h1 align="center">Hi 👋, I'm Mohd Huzaifa Siddiqui</h1>
-<h3 align="center">AIML Engineer · Building practical GenAI agents, RAG systems & AI automation</h3>
+<!-- Animated wave header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mohd%20Huzaifa%20Siddiqui&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AIML%20Engineer%20%E2%80%A2%20GenAI%20%E2%80%A2%20AI%20Automation&descAlignY=58&descSize=18"/>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Huzaifa;AIML+Engineer+%40+Silicon+Interfaces;I+build+GenAI+agents+%26+RAG+systems;Automating+content+with+AI+at+%E2%82%B90+cost;B.E.+CS+(AIML)+%7C+Azure+AZ-305+Certified" alt="Typing SVG"/></a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/huzaifa-siddiqui-393b08247"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -9,7 +13,7 @@
 
 ---
 
-### 🧠 About me
+### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About me
 - 💼 **AIML Engineer** at **Silicon Interfaces**, working on **B2Cie™**, an AI education agent platform
 - 🎓 B.E Computer Science AIML Graduate, University of Mumbai (2025)
 - 🔭 Currently building: **Knee Osteoarthritis grading with Deep Learning** (CNN + Grad-CAM) and a **free AI video automation pipeline**
@@ -58,10 +62,26 @@
 
 ### 📊 GitHub stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=huzaifasddiquii&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifasddiquii&layout=compact&theme=github_dark&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=huzaifasddiquii&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifasddiquii&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=huzaifasddiquii&theme=tokyonight&hide_border=true"/>
+</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=huzaifasddiquii&theme=tokyo-night&hide_border=true&area=true"/>
+</p>
+
+### 🐍 Contribution snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huzaifasddiquii/huzaifasddiquii/output/github-contribution-grid-snake-dark.svg"/>
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/huzaifasddiquii/huzaifasddiquii/output/github-contribution-grid-snake.svg"/>
+  </picture>
 </p>
 
 ---
 
 <p align="center"><i>Open to collaborations on GenAI, AI agents and automation. Let's connect on <a href="https://www.linkedin.com/in/huzaifa-siddiqui-393b08247">LinkedIn</a>!</i></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
