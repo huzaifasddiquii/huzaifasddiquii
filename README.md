@@ -11,7 +11,7 @@
 
 ### 🧠 About me
 - 💼 **AIML Engineer** at **Silicon Interfaces**, working on **B2Cie™**, an AI education agent platform
-- 🎓 Pursuing **MSc in Data Science** · B.Sc. graduate, University of Mumbai (2025)
+- 🎓 B.E Computer Science AIML Graduate, University of Mumbai (2025)
 - 🔭 Currently building: **Knee Osteoarthritis grading with Deep Learning** (CNN + Grad-CAM) and a **free AI video automation pipeline**
 - ☁️ **Microsoft Certified: Azure Solutions Architect (AZ-305)** · NVIDIA & Google AI certified · Generative AI with LLMs (DeepLearning.AI & AWS)
 - 📍 Thane, Maharashtra, India
