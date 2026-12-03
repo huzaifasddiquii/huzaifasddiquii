@@ -5,6 +5,8 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Huzaifa;AIML+Engineer+%40+Silicon+Interfaces;I+build+GenAI+agents+%26+RAG+systems;Automating+content+with+AI+at+%E2%82%B90+cost;B.E.+CS+(AIML)+%7C+Azure+AZ-305+Certified" alt="Typing SVG"/></a>
 </p>
 
+<p align="center"><img src="https://komarev.com/ghpvc/?username=huzaifasddiquii&style=flat-square&color=36BCF7&label=Profile+views"/></p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/huzaifa-siddiqui-393b08247"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/huzaifasddiquii?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
@@ -14,10 +16,23 @@
 ---
 
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About me
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
 - 💼 **AIML Engineer** at **Silicon Interfaces**, working on **B2Cie™**, an AI education agent platform
-- 🎓 B.E Computer Science AIML Graduate, University of Mumbai (2025)
-- ☁️ **Microsoft Certified: Azure Solutions Architect (AZ-305)** · NVIDIA & Google AI certified · Generative AI with LLMs (DeepLearning.AI & AWS)
+- 🎓 **B.E. Computer Science (AIML)**, University of Mumbai (2025)
+- 🧩 I love turning ideas into **working AI products**: agents, RAG apps and automations that run on their own
+- ⚡ Fun fact: my YouTube health channel is made **100% by an AI pipeline I built**, at ₹0 cost
 - 📍 Thane, Maharashtra, India
+
+</td>
+<td width="40%" align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding"/>
+</td>
+</tr>
+</table>
 
 <h3 align="center">🔭 Currently building</h3>
 <p align="center">
@@ -30,6 +45,16 @@
   <img src="https://img.shields.io/badge/LLM-Agents-8a2be2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Voice-AI-00b894?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Computer-Vision-f39c12?style=for-the-badge"/>
+</p>
+
+---
+
+### 🏅 Certifications
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft-Azure%20Solutions%20Architect%20(AZ--305)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NVIDIA-AI%20Certified-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google-AI%20Certified-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DeepLearning.AI%20%26%20AWS-GenAI%20with%20LLMs-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
 ---

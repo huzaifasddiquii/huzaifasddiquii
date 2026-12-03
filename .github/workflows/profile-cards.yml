@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "0 1 * * *"   # roz update
   workflow_dispatch:
+  push:
+    branches: [main]   # README push hote hi cards ban jaayein (bot ka apna commit dobara trigger nahi karta)
 permissions:
   contents: write
 jobs:
